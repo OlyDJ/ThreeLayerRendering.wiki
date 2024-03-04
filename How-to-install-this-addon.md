@@ -1,1 +1,6 @@
-v
+- Download the zip file.
+- Open Blender and go to Edit - Preferences
+- Go to Add-ons Tab.
+- Press Install button, and search for the downloaded zip file.
+- Select it and press Install
+- Just click the box to enable it and you are ready to go.
