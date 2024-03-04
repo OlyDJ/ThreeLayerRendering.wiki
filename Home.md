@@ -36,7 +36,7 @@ It had been a long time since I asked myself: How the hell professional studios 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
-### How to use it?
+### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
 Select Focus object, select camera (or active camera will be used instead.
 Select the objects you want to split (or a collection), and press Process button.
@@ -45,7 +45,7 @@ Now you can render.
 All View Layers related settings for the final render will be available without actually switching between them. 
 Thats all!
 
-### How to install this addon:
+### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon):
 
 - Download the zip file.
 - Open Blender and go to Edit - Preferences
