@@ -24,7 +24,7 @@ Support for Blender 4 +
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
 
-### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links)
+### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links):
 
 
 Video - 
@@ -36,7 +36,7 @@ It had been a long time since I asked myself: How the hell professional studios 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
-### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
+### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon):
 
 Select Focus object, select camera (or active camera will be used instead.
 Select the objects you want to split (or a collection), and press Process button.
