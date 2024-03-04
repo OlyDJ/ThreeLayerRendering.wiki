@@ -1,1 +1,1 @@
-v
+Select Focus object, select camera (or active camera will be used instead. Select the objects you want to split (or a collection), and press Process button. Once you end up splitting, press Create View Layers button. Now you can render. All View Layers related settings for the final render will be available without actually switching between them. Thats all!
