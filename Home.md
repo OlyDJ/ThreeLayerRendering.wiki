@@ -24,7 +24,7 @@ Support for Blender 4 +
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
 
-### Links
+### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links)
 
 
 Video - 
