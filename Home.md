@@ -4,7 +4,7 @@ Automatically splits geometry into three different view layers (Background, Fore
 
 Press a button to split objects or collections, and press another button to create the View Layers. Once you have all your objects and collections processed, you will find an interface to setup each view layer with its passes and the collections directly, without the need to switch between them (which is a waste of time sometimes).
 
-TLR splits meshes, surfaces, meta-balls and texts. For objects with Geometry Nodes, TLR will try to find the "first" Instances On Points node, and connect a group to its Selection input socket. I've not found a way to know which Instance On Points node is the correct if it is not in the root of GN modifier, so if that node is anywhere else (a group inside the node tree) this method will not work. It is better for performance to not create some instances, instead of deleting them later. 
+TLR splits meshes, surfaces, meta-balls and texts. For objects with Geometry Nodes, there is Smart Geo Nodes option, which will try to find the "first" Instances On Points node, and connect a group to its Selection input socket. I've not found a way to know which Instance On Points node is the correct if it is not in the root of GN modifier, so if that node is anywhere else (a group inside the node tree) this method will not work. It is better for performance to not create some instances, instead of deleting them later. 
 
 ### Features
 
@@ -13,7 +13,7 @@ Support for Blender 4 +
 - Splits geometry into 3 different layers (Background, Foreground and Focus).
 - Creates View Layers for each one automatically. 
 - Custom camera, or active camera (with timeline markers).
-- Objects with geometry nodes have an option to change the mask domain (Point, Edge, Face, Spline and Instamce).
+- Option Smart Geo Nodes, for objects with geometry nodes, to change the mask domain (Point, Edge, Face, Spline and Instamce).
 - Option to change Foreground width.
 - Option to change Focus object location, rotation and scale. (Do not try to move TLR Focus object manually!)
 - Option to change Masks Z location (which depending on the total height of your scene can be useful). 
