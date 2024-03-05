@@ -13,9 +13,10 @@ Support for Blender 4 +
 - Splits geometry into 3 different layers (Background, Foreground and Focus).
 - Creates View Layers for each one automatically. 
 - Custom camera, or active camera (with timeline markers).
-- Option Smart Geo Nodes, for objects with geometry nodes, to change the mask domain (Point, Edge, Face, Spline and Instamce).
+- Option Smart Geo Nodes, for objects with geometry nodes and Instances On Points nodes in root of the node tree (It will save a lot of resources and improve performance, if that's the case).
+- Option to change the mask domain (Point, Edge, Face, Spline and Instance) for objects with GN and without Instances On Points in the root.
 - Option to change Foreground width.
-- Option to change Focus object location, rotation and scale. (Do not try to move TLR Focus object manually!)
+- Option to change Focus object location, rotation and scale. (Use this settings, do not try to move TLR Focus object manually!)
 - Option to change Masks Z location (which depending on the total height of your scene can be useful). 
 - Option to create a new View Layer for selected objects or active collection with just one click.
 - Interface to switch between View Layers options directly, without actually change the active View Layer (which is time and resource saving, depending on the project).
@@ -40,8 +41,9 @@ Well, it is not true. We can tweak some stuff, to get something similar to that 
 
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon):
 
-Select Focus object, select camera (or active camera will be used instead.
+Select Focus object, select camera (or active camera will be used instead).
 Select the objects you want to split (or a collection), and press Process button.
+For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
 Once you end up splitting, press Create View Layers button.
 Now you can render.
 All View Layers related settings for the final render will be available without actually switching between them. 
