@@ -27,17 +27,14 @@ Support for Blender 4 +
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
 
-### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links):
-
-
-Video - 
-
 
 ### Why I created TLR?
 
 It had been a long time since I asked myself: How the hell professional studios render the scenes? Of course it's all about layers. The more splited the objects, the more control you will have. Even knowing how to render different objects in layers with Blender, It was very hard to do it and get a decent composition later. What I learned is that to make it work properly, we must render almost each object on the scene in different layers. 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
+
+### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links)
 
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
