@@ -42,6 +42,7 @@ Well, it is not true. We can tweak some stuff, to get something similar to that 
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon):
 
 Select Focus object, select camera (or active camera will be used instead).
+![Pic1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f02d14c9-cff9-4933-84c4-ea1c0376d9a3)
 Select the objects you want to split (or a collection), and press Process button.
 For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
 Once you end up splitting, press Create View Layers button.
