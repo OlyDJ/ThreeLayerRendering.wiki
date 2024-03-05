@@ -36,6 +36,9 @@ Well, it is not true. We can tweak some stuff, to get something similar to that 
 
 ### Links:
 
+BlenderMarket: 
+Gumroad: 
+
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
 ### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
