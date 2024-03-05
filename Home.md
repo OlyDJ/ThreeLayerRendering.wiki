@@ -34,7 +34,7 @@ It had been a long time since I asked myself: How the hell professional studios 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
-### [Links](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Links)
+### Links:
 
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
