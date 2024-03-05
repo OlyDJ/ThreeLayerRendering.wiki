@@ -39,16 +39,9 @@ It had been a long time since I asked myself: How the hell professional studios 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
-### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon):
+### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
-### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon):
-
-- Download the zip file.
-- Open Blender and go to Edit - Preferences
-- Go to Add-ons Tab.
-- Press Install button, and search for the downloaded zip file.
-- Select it and press Install
-- Just click the box to enable it and you are ready to go.
+### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
 
 Enjoy it!!!
 
