@@ -30,7 +30,7 @@ Support for Blender 4 +
 
 ### Why I created TLR?
 
-It had been a long time since I asked myself: How the hell professional studios render the scenes? Of course it's all about layers. The more splited the objects, the more control you will have. Even knowing how to render different objects in layers with Blender, It was very hard to do it and get a decent composition later. What I learned is that to make it work properly, we must render almost each object on the scene in different layers. 
+It had been a long time since I asked myself: How the hell professional studios render the scenes? Of course it's all about layers. The more splited the objects, the more control you will have. Even knowing how to render different objects in layers with Blender, It was very hard to do it and get a decent composition. What I learned is that to make it work properly, we must render almost each object on the scene in different layers. 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
