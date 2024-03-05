@@ -42,12 +42,20 @@ Well, it is not true. We can tweak some stuff, to get something similar to that 
 ### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon):
 
 Select Focus object, select camera (or active camera will be used instead).
+
 ![Pic1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f02d14c9-cff9-4933-84c4-ea1c0376d9a3)
+
 Select the objects you want to split (or a collection), and press Process button.
+
+![Pic2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/bf2d9ce2-b1d9-4b5a-a992-b0d06e16a385)
+
 For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
 Once you end up splitting, press Create View Layers button.
+![Pic3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/cba7dd9e-f9cc-421c-be9d-365913161abd)
+
 Now you can render.
 All View Layers related settings for the final render will be available without actually switching between them. 
+
 Thats all!
 
 ### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon):
