@@ -6,11 +6,11 @@ Select the objects you want to split (or a collection), and press Process button
 
 ![tlr2_2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0a4bbee1-167c-4359-854b-21747d3508a8)
 
-There are options to move and scale Focus area that can be animated.
+There are options to move and scale Focus area, that can be animated.
 
 ![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
 
-Once you end up splitting, press Create View Layers button.
+Once you end up splitting, enable View Layers, and press Create View Layers button.
 
 ![tlr2_4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c0a32d4a-0c5c-475d-a390-6f64bd7833a1)
 
