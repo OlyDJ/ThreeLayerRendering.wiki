@@ -2,11 +2,11 @@ Select Focus object and camera (or leave it blank and active camera will be used
 
 ![tlr2_1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7a291b3f-c3ba-44c7-bb36-658a90338678)
 
-Select the objects you want to split (or a collection), and press Process button.
+Select the objects you want to split (or a collection), and press Process button. For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
 
 ![tlr2_2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0a4bbee1-167c-4359-854b-21747d3508a8)
 
-For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
+There are options to move and scale Focus area that can be animated.
 
 ![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
 
