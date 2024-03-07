@@ -10,11 +10,11 @@ There are options to scale the width of Foreground area and to move and scale Fo
 
 ![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
 
-Once you end up splitting, enable View Layers, and press Create View Layers button. 
+Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press Create New View Layer, which will have the name of the collection or the active object. 
 
 ![tlr2_4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c0a32d4a-0c5c-475d-a390-6f64bd7833a1)
 
-Background, Foreground and Focus View Layers are now created.
+
 
 ![tlr2_5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2b2edcd8-25b1-4aec-9c17-acb436a32ea3)
 
