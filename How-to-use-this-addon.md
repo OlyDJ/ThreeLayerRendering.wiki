@@ -18,7 +18,7 @@ By selecting any View Layer, you will be able to switch to it, or enable/disable
 
 ![tlr2_5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2b2edcd8-25b1-4aec-9c17-acb436a32ea3)
 
-All View Layers related settings for the final render will be available without actually switching between them. 
+Show View Layer Collections will present you a collections list. Select the View Layer you want to change, and you can enable/disable collections, as well as make them Holdout or Indirect Only for that selected View Layer. And again, without having to switch between View Layers.
 
 ![tlr2_6](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/5c355060-fe4e-4d87-b951-39f558a39e7c)
 
