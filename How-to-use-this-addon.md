@@ -1,23 +1,25 @@
-Select Focus object, select camera (or active camera will be used instead).
+Select Focus object and camera (or leave it blank and active camera will be used instead).
 
-![Pic1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f02d14c9-cff9-4933-84c4-ea1c0376d9a3)
+![tlr2_1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7a291b3f-c3ba-44c7-bb36-658a90338678)
 
 Select the objects you want to split (or a collection), and press Process button.
 
-![Pic2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/bf2d9ce2-b1d9-4b5a-a992-b0d06e16a385)
+![tlr2_2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0a4bbee1-167c-4359-854b-21747d3508a8)
 
 For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
 
-![Pic3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/cba7dd9e-f9cc-421c-be9d-365913161abd)
+![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
 
 Once you end up splitting, press Create View Layers button.
 
-![Pic4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/088b4761-41ad-4324-a3ed-f01207ca9cc1)
+![tlr2_4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c0a32d4a-0c5c-475d-a390-6f64bd7833a1)
 
 Now you can render.
 
+![tlr2_5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2b2edcd8-25b1-4aec-9c17-acb436a32ea3)
+
 All View Layers related settings for the final render will be available without actually switching between them. 
 
-![Pic5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/09296381-5125-48f0-be12-b22a95b8d5b1)
+![tlr2_6](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/5c355060-fe4e-4d87-b951-39f558a39e7c)
 
 Thats all!
