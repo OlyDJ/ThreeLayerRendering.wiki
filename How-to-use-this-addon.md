@@ -14,7 +14,7 @@ Once you end up splitting, enable View Layers, and press Create View Layers butt
 
 ![tlr2_4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c0a32d4a-0c5c-475d-a390-6f64bd7833a1)
 
-
+By selecting any View Layer, you will be able to switch to it, or enable/disable Use for rendering. There is no need to switch between View Layers. By enabling Show View Layers Passes you will be able to enable/disable passes for selected View Layer, again without having to switch to other View Layers.
 
 ![tlr2_5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2b2edcd8-25b1-4aec-9c17-acb436a32ea3)
 
