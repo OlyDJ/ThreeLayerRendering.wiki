@@ -2,7 +2,7 @@
 
 Automatically splits geometry into three different view layers (Background, Foreground and Focus), giving the ability to do professional renderings in just a few seconds by pressing 2 buttons. It works by measuring distance between the camera and the selected focus object, so it doesn't matter if the focus object has animation. And it works with timeline camera markers.
 
-Press a button to split objects or collections, and press another button to create the View Layers. Once you have all your objects and collections processed, you will find an interface to setup each view layer with its passes and the collections directly, without the need to switch between them (which is a waste of time sometimes).
+Press a button to split objects or collections, and press another button to create the View Layers. Once you have all your objects and collections processed, you will find an interface to setup each view layer with its passes and collections settings directly, without the need to switch between them (which, sometimes, is a waste of time and resources).
 
 TLR splits meshes, surfaces, meta-balls and texts. For objects with Geometry Nodes, there is Smart Geo Nodes option, which will try to find the "first" Instances On Points node, and connect a group to its Selection input socket. I've not found a way to know which Instance On Points node is the correct if it is not in the root of GN modifier, so if that node is anywhere else (a group inside the node tree) this method will not work. It is better for performance to not create some instances, instead of deleting them later. 
 
@@ -22,7 +22,7 @@ Support for Blender 4 +
 - Interface to switch between View Layers options directly, without actually change the active View Layer (which is time and resource saving, depending on the project).
 - Option to exclude View Layers directly.
 - Option to set Active View Layer.
-- Change View Layer passes directly.
+- Option to change View Layer passes directly.
 - Change Exclude, Hide In Viewport, Holdout and Only Indirect of any collection directly.
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
