@@ -44,7 +44,7 @@ When I create a new View Layer, collection settings are not all enabled.
 
 **ANSWER:**
 
-When TLR creates a new View Layer it makes a COPY of the active one. And each time, it makes the new View Layer active (that's how Blender works, there is no way to create them without making them active. Anyway you can setup each View Layer from TLR panel
+When TLR creates a new View Layer it makes a COPY of the active one. And each time, it makes the new View Layer active (that's how Blender works, there is no way to create them without making them active). Anyway you can setup each View Layer from TLR panel
 
 ----------------
 
