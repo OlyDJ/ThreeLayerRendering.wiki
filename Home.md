@@ -53,7 +53,7 @@ Gumroad:
 
 ### Changelog
 
-- [Changelog](https://github.com/OlyDJ/SplitRenderTool/wiki/Changelog)
+- [Changelog](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Changelog)
 
 ### Troubleshooting
 
