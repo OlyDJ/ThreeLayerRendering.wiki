@@ -1,10 +1,11 @@
 
-KNOWN ISSUES:
+## KNOWN ISSUES:
 
 - After save a project with TLR enabled, when opening again Blender crashes. The Blender file is NOT CORRUPTED, keep trying opening it and it will work. I do not know what is the reason yet, because the code is very simple, but I will fix it as soon as possible.
 
+----------------
 
-QUESTION:
+### QUESTION:
 
 After splitting process, I don't see the focus area.
 
