@@ -5,3 +5,10 @@
 - Initial release.
 
 ---------------
+
+1.0.1
+
+- Minor fixes.
+- Added recursive collections to View Layer from collection option. Now all collections inside selected one will be created too.
+
+---------------
