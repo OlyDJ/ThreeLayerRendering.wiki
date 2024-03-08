@@ -5,21 +5,21 @@
 
 ----------------
 
-### QUESTION:
+**QUESTION:**
 
 After splitting process, I don't see the focus area.
 
-ANSWER:
+**ANSWER:**
 
 Depending on the size of your objects in the scene, the focus area can be very small or too big. Go to Split Settings and change Focus Scale.
 
 ----------------
 
-QUESTION:
+**QUESTION:**
 
 When I press Process collection, it does nothing.
 
-ANSWER:
+**ANSWER:**
 
 If there are no objects (or they are hided) TLR will not have anything to process. Make sure there are objects inside, and they are not hided.
 
@@ -27,31 +27,31 @@ NOTE! TLR will not process collections inside the selected collection. That is i
 
 ----------------
 
-QUESTION:
+**QUESTION:**
 
 When I press Process collection, it process another collection.
 
-ANSWER:
+**ANSWER:**
 
 If the "selected" collection is excluded or hided, that collection isn't actually selected. Selected collection is the one that has its icon brighter than the others. Pay attention to the icon, not the "row" selected in Outliner.
 
 ----------------
 
-QUESTION:
+**QUESTION:**
 
 When I create a new View Layer, collection settings are not all enabled.
 
-ANSWER:
+**ANSWER:**
 
 When TLR creates a new View Layer it makes a COPY of the active one. And each time, it makes the new View Layer active (that's how Blender works, there is no way to create them without making them active. Anyway you can setup each View Layer from TLR panel
 
 ----------------
 
-QUESTION:
+**QUESTION:**
 
 I really do not understand how to setup View Layers with this interface.
 
-ANSWER:
+**ANSWER:**
 
 Yes, it is a bit confusing. The problem is that we are used to looking at the Outliner panel, which is the active View Layer. Do not look at Outliner while using TLR View Layers settings, and remember that selected View Layer is active View Layer.
 
