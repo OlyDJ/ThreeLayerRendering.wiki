@@ -10,5 +10,6 @@
 
 - Minor fixes.
 - Added recursive collections to View Layer from collection option. Now all collections inside selected one will be created too.
+- Added option to remove selected View Layer.
 
 ---------------
