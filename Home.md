@@ -34,17 +34,28 @@ It had been a long time since I asked myself: How the hell professional studios 
 
 Well, it is not true. We can tweak some stuff, to get something similar to that professional renders, so I decided to create TLR.
 
+Enjoy it!!!
+
+
 ### Links:
 
 BlenderMarket: 
 
 Gumroad: 
 
-### [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
 
-### [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
+## Documentation
 
-Enjoy it!!!
+### Guides and Info
 
+- [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
 
+### Changelog
+
+- [Changelog](https://github.com/OlyDJ/SplitRenderTool/wiki/Changelog)
+
+### Troubleshooting
+
+- [Most asked question](https://github.com/OlyDJ/SplitRenderTool/wiki/Most-asked-questions)
 
