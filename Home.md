@@ -57,5 +57,5 @@ Gumroad:
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/SplitRenderTool/wiki/Most-asked-questions)
+- [Most asked question](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Most-asked-questions)
 
