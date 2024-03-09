@@ -25,3 +25,9 @@
 - Added Culling Mask Z Location (in case of glitches just set this to a higher value).
 
 ---------------
+
+1.0.3
+
+- Fixed Camera Culling first state.
+
+---------------
