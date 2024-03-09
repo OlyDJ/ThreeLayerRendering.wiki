@@ -15,3 +15,13 @@
 - Added Expand/Collapse properties to Collections list.
 
 ---------------
+
+1.0.2
+
+- Added Camera Culling option (Initial state).
+- Added Culling Start and End Area Width options.
+- Added Culling Area Location options.
+- Added Culling Area Scale options.
+- Added Culling Mask Z Location (in case of glitches just set this to a higher value).
+
+---------------
