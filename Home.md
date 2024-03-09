@@ -28,6 +28,11 @@ Support for Blender 4 +
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
 
+- Camera Culling option (Initial state).
+- Culling Start and End Area Width options.
+- Culling Area Location options.
+- Culling Area Scale options.
+- Culling Mask Z Location (in case of glitches just set this to a higher value).
 
 ### Why I created TLR?
 
