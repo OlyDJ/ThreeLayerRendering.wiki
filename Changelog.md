@@ -28,6 +28,6 @@
 
 1.0.3
 
-- Fixed Camera Culling first state.
+- Fixed Camera Culling first state. Camera Culling is now disabled by default. 
 
 ---------------
