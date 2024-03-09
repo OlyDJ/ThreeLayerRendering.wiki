@@ -18,10 +18,11 @@ Support for Blender 4 +
 - Option to change Foreground width.
 - Option to change Focus object location, rotation and scale. (Use this settings, do not try to move TLR Focus object manually!)
 - Option to change Masks Z location (which depending on the total height of your scene can be useful). 
-- Option to create a new View Layer for selected objects or active collection with just one click.
+- Option to create a new View Layer for selected objects or active collection with just one click (recursive collections included).
 - Interface to switch between View Layers options directly, without actually change the active View Layer (which is time and resource saving, depending on the project).
 - Option to exclude View Layers directly.
 - Option to set Active View Layer.
+- Option to remove View Layers.
 - Option to change View Layer passes directly.
 - Change Exclude, Hide In Viewport, Holdout and Only Indirect of any collection directly.
 - Option to show only TLR View Layers.
