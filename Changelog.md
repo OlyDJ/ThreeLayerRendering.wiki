@@ -31,3 +31,9 @@
 - Fixed Camera Culling first state. Camera Culling is now disabled by default. 
 
 ---------------
+
+1.0.4
+
+- Added Change View Layers order option.
+
+---------------
