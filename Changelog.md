@@ -34,6 +34,6 @@
 
 1.0.4
 
-- Added Change View Layers order option.
+- Added Change View Layers order option. While changing them, every other settings will be hided. 
 
 ---------------
