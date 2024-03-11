@@ -34,6 +34,8 @@
 
 1.0.4
 
+- Fixed minor bugs.
 - Added Change View Layers order option. While changing them, every other settings will be hided. 
+- Added icon to Collections List.
 
 ---------------
