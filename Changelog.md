@@ -37,5 +37,6 @@
 - Fixed minor bugs.
 - Added Change View Layers order option. While changing them, every other settings will be hided. 
 - Added icon to Collections List.
+- Added automation to Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root. 
 
 ---------------
