@@ -44,6 +44,6 @@
 1.0.5
 
 - Fixed Culling Mask object repeated for each selected object. 
-- Fixed New View Layer sometimes excluded when created.
+- Fixed new collection sometimes excluded when creating "New View Layer from Collection".
 
 ---------------
