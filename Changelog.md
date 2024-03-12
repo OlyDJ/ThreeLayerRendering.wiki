@@ -40,3 +40,10 @@
 - Added automation to Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root. 
 
 ---------------
+
+1.0.5
+
+- Fixed Culling Mask object repeated for each selected object. 
+- Fixed New View Layer sometimes excluded when created.
+
+---------------
