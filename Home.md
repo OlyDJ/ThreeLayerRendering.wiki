@@ -34,6 +34,9 @@ Support for Blender 4 +
 - Culling Area Scale options.
 - Culling Mask Z Location (in case of glitches just set this to a higher value).
 
+- Change View Layers order option. While changing them, every other settings will be hided.
+- Automatic Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root.
+
 ### Why I created TLR?
 
 It had been a long time since I asked myself: How the hell professional studios render the scenes? Of course it's all about layers. The more splited the objects, the more control you will have. Even knowing how to render different objects in layers with Blender, It was very hard to do it and get a decent composition. What I learned is that to make it work properly, we must render almost each object on the scene in different layers. 
