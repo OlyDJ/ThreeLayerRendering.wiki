@@ -47,3 +47,14 @@
 - Fixed new collection sometimes excluded when creating "New View Layer from Collection".
 
 ---------------
+
+1.1.0
+
+- Fixed Camera Culling mask location.
+- Camera Culling now affects meshes.
+- Added option to enable/disable Culling in Meshes.
+- Added option to enable/disable Culling in Geometry Nodes.
+- Added option to Clean Unused Data.
+- Split Options Panel enhanced.
+
+---------------
