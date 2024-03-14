@@ -28,14 +28,18 @@ Support for Blender 4 +
 - Option to show only TLR View Layers.
 - Option to show only TLR collections.
 
-- Camera Culling option (Initial state).
+- Camera Culling option.
+- Camera Culling on Meshes option.
+- Camera Culling on Geometry Nodes option.
 - Culling Start and End Area Width options.
 - Culling Area Location options.
 - Culling Area Scale options.
 - Culling Mask Z Location (in case of glitches just set this to a higher value).
 
+
 - Change View Layers order option. While changing them, every other settings will be hided.
 - Automatic Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root.
+
 
 ### Why I created TLR?
 
