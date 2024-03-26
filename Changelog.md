@@ -58,3 +58,18 @@
 - Split Options Panel enhanced.
 
 ---------------
+
+1.2.0
+
+- Added Cryptomatte passes.
+- Added Shader AOVs passes.
+- Added Light Groups passes.
+- Added Debug and Alpha Threshold to passes.
+- Added Filter options to passes.
+- Added Override options to passes.
+- Added "Expand All Collections" and "Collapse All Collections" to Collections List.
+- Added Debug Mode to add-on preferences (in case of bug, enable Debug Mode and start Blender from Console).
+- Changed some Interface elements.
+- Fixed minor bugs.
+
+---------------
