@@ -1,5 +1,5 @@
 
-You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise click "Just use View Layers" button (Note that you will not be able to split objects later).
+You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise press "Just use View Layers" button (Note that you will not be able to Split Objects later).
 
 ![TLR_Doc_00](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3d53ca28-4a57-46f8-9eed-75121e306a90)
 
@@ -13,7 +13,14 @@ Once focus is selected, Split Objects panel will be visible, and View Layers wil
 
 "Remove unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
 
+Now select the objects or a collection you want to split (for this example I will choose a collection), and press "Process selected collection".
+
 ![TLR_Doc_03](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3b90539b-c7eb-469c-b8a4-d6faf8a8717f)
+
+As you can see, selected collection had been disabled, and TLR has created a new collection. Inside of it, there are 4 objects (TLR internal objects) and 3 collections (Background, Focus and Foreground). Inside all of them, we find the selected collection.
+
+![TLR_Doc_04](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/6ac28ae8-0c8c-4747-a62d-0e4ec40f2a8b)
+
 
 There are options to scale the width of Foreground area and to move and scale Focus area, that can be animated. The last option is useful if  you see any glitch on Foreground area. 
 
