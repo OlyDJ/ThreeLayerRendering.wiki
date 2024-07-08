@@ -1,1 +1,25 @@
-H
+Select Focus object and camera (or leave it blank and active camera will be used instead).
+
+![tlr2_1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7a291b3f-c3ba-44c7-bb36-658a90338678)
+
+Select the objects you want to split (or a collection), and press Process button. For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option.
+
+![tlr2_2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0a4bbee1-167c-4359-854b-21747d3508a8)
+
+There are options to scale the width of Foreground area and to move and scale Focus area, that can be animated. The last option is useful if  you see any glitch on Foreground area. 
+
+![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
+
+Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
+
+![tlr2_4](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c0a32d4a-0c5c-475d-a390-6f64bd7833a1)
+
+By selecting any View Layer, you will be able to switch to it, or enable/disable Use for rendering. There is no need to switch between View Layers. By enabling Show View Layers Passes you will be able to enable/disable passes for selected View Layer, again without having to switch to other View Layers.
+
+![tlr2_5](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2b2edcd8-25b1-4aec-9c17-acb436a32ea3)
+
+Show View Layer Collections will present you a collections list. Select the View Layer you want to change, and you can enable/disable collections, as well as make them Holdout or Indirect Only for that selected View Layer. And again, without having to switch between View Layers.
+
+![tlr2_6](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/5c355060-fe4e-4d87-b951-39f558a39e7c)
+
+Thats all!
