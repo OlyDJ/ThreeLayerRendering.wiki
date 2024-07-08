@@ -15,7 +15,7 @@ For objects with Geometry Nodes, and with Instances On Points node/s in the root
 
 There are options to scale the width of Foreground area and to move and scale Focus area, that can be animated. The last option is useful if  you see any glitch on Foreground area. 
 
-![tlr2_3](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f5416490-1ea7-446f-9a7d-63f3116f6191)
+![TLR_Doc_02](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c7c9ec34-9f59-4e0a-b1c0-320c087f5b99)
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
 
