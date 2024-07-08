@@ -61,9 +61,11 @@ And this is with Culling enabled:
 
 Just a moment after enabling Culling you will get smooth Blender interface (Depending on the project size, of course).
 
+We can now adjust the camera side width, the front side width, the location and the scale of the mask. And again, fully animatable, so if Camera and Focus are animated, Background and Foreground areas will change.
+
 ![TLR_Doc_11](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/10fb19e6-0896-49e1-8035-284c1e22e8d5)
 
-We can now adjust the camera side width, the front side width, the location and the scale of the mask. And again, fully animatable.
+## View Layers
 
 ![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
 
