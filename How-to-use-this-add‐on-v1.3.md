@@ -3,7 +3,7 @@ You must select Focus object and camera (or leave it blank and active camera wil
 
 ![TLR_Doc_00](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3d53ca28-4a57-46f8-9eed-75121e306a90)
 
-Select the objects you want to split (or a collection), and press Process button. "Remove unused objects" does exactly that. For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option. Instead of deleting geometry, it will prevent to create that instances (which is resources saving)
+Now select the objects you want to split (or a collection), and press Process button. "Remove unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
 
 ![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
 
