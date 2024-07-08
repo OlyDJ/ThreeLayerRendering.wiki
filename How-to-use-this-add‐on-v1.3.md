@@ -1,11 +1,11 @@
 
 You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise click "Just use View Layers" button (Note that you will not be able to split objects later).
 
-![tlr2_1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7a291b3f-c3ba-44c7-bb36-658a90338678)
+![TLR_Doc_00](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3d53ca28-4a57-46f8-9eed-75121e306a90)
 
 Select the objects you want to split (or a collection), and press Process button. "Remove unused objects" does exactly that. For objects with Geometry Nodes and with Instances On Points nodes in the root of the node tree, use Smart Geo Nodes option. Instead of deleting geometry, it will prevent to create that instances (which is resources saving)
 
-![tlr2_2](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0a4bbee1-167c-4359-854b-21747d3508a8)
+![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
 
 There are options to scale the width of Foreground area and to move and scale Focus area, that can be animated. The last option is useful if  you see any glitch on Foreground area. 
 
