@@ -11,13 +11,15 @@ Once focus is selected, Split Objects panel will be visible, and View Layers wil
 
 ![TLR_Doc_02](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c7c9ec34-9f59-4e0a-b1c0-320c087f5b99)
 
-"Remove unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
+"Clean unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
 
 Now select the objects or a collection you want to split (for this example I will choose a collection), and press "Process selected collection".
 
 ![TLR_Doc_03](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3b90539b-c7eb-469c-b8a4-d6faf8a8717f)
 
 As you can see, selected collection had been disabled, and TLR has created a new collection. Inside of it, there are 4 objects (TLR internal objects) and 3 collections (Background, Focus and Foreground). Inside all of them, we find the selected collection.
+
+Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. TLR will determine if it can process them with "Smart Geometry Nodes" option, and it will be available only for those. 
 
 ![TLR_Doc_04](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/6ac28ae8-0c8c-4747-a62d-0e4ec40f2a8b)
 
