@@ -71,17 +71,23 @@ Enable View Layers feature anytime you want by pressing "Create View Layers" but
 
 ![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
 
-View Layers settings now are visible, and we can start working with layers. First we have "Create View Layer from collection" (or objects) button. If you select a collection or an object (the clouds for example), this option will create a new View Layer with its name.
+View Layers settings now are visible, and we can start working with layers. 
 
-Next we have the View Layers list. We can filter TLR layers with "Show only TLR layers" button. 
-
-All the items have buttons to "Exclude", "Open" and "Remove" ("Open" and "Remove" are only visible if the item is selected).
+First we have "Create View Layer from collection" (or objects) button. If you select a collection or an object (the clouds for example), this option will create a new View Layer with its name.
 
 ![TLR_Doc_13](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/da1c2a22-ac40-426c-9668-a73edeb92b94)
 
-Depending on the amount of layers, and the project size, it can take a while to finish
+Next we have the View Layers list. We can filter TLR layers with "Show only TLR layers" button. All the items have buttons to "Exclude", "Open" and "Remove" ("Open" and "Remove" are only visible if the item is selected).
 
 ![TLR_Doc_14](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7952c929-f055-4424-94f7-868501307008)
+
+"Move up" and "Move down" buttons appear under the list ONLY if "Show only TLR layers" is disabled. They let us to change View Layers order (Note that while changing all other options are gone, they will be back after "Applying" or "Cancel" new order).
+
+![TLR_Doc_15](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/ba0736d2-0f61-43fb-9c00-00d40f843a65)
+
+Depending on the amount of layers, and the project size, it can take a while to finish (over 60 secs in this project and computer).
+
+![TLR_Doc_16](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0cc1a8b5-9861-450c-9a2c-ad795cb21e9c)
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
 
