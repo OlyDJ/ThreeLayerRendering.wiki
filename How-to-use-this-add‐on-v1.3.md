@@ -1,4 +1,5 @@
-Select Focus object and camera (or leave it blank and active camera will be used instead).
+
+You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise click "Just use View Layers" button (Note that you will not be able to split objects later).
 
 ![tlr2_1](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7a291b3f-c3ba-44c7-bb36-658a90338678)
 
