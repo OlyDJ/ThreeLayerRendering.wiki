@@ -25,6 +25,12 @@ Now I select another collection that contains objects with Geometry Nodes, and "
 
 On the first "Split Objects" process, you will see some new panels. 
 
+This is basically what is happening right now:
+
+![TLR_Doc_07](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/4ff2f529-ae7e-4275-9f40-281c6222af4c)
+
+We have a camera (Red), a focus object (Blue), a foreground (Green) and a background (Purple). The foreground is connected to the camera and to the focus, so it will grown or screw based on the distance between them along the animation.
+
 ### Split Settings
 
 Use this option in case of wrong domain (Geometry Nodes objects are not affected by this option). Select an object that had been already process, and you will be able to change its domain type.
@@ -33,15 +39,16 @@ Use this option in case of wrong domain (Geometry Nodes objects are not affected
 
 ### Foreground Settings
 
-This is basically what is happening right now:
-
-![TLR_Doc_07](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/4ff2f529-ae7e-4275-9f40-281c6222af4c)
-
-We have a camera (Red), a focus object (Blue), a foreground (Green) and a background (Purple). The foreground is connected to the camera and to the focus, so it will grown or screw based on the distance between them along the animation.
-
-There are options to scale the width of Foreground area and to move and scale Focus area, that can be animated. The last option is useful if  you see any glitch on Foreground area. 
+We can scale the width of Foreground area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use it if you see wrong behavior on Foreground/Background areas. 
 
 ![TLR_Doc_06](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f0951a91-7dd5-4e08-8dfd-614296565605)
+
+![TLR_Doc_08](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/00649f16-b181-4c6f-b558-be66181035ef)
+
+![TLR_Doc_09](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7b46e0c7-a992-4bff-82e7-679ad801267e)
+
+
+
 
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
