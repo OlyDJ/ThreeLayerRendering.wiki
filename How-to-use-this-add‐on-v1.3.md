@@ -5,9 +5,11 @@ You must select Focus object and camera (or leave it blank and active camera wil
 
 Once focus is selected, Split Objects panel will be visible, and View Layers will temporarily disappear (don't worry, it will be available after first Split Objects process). 
 
-### Split Objects
+## Split Objects
 
-Now select the objects you want to split (or a collection), and press Process button. "Remove unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
+Now select the objects you want to split (or a collection) in Outliner, and press Process button. 
+"Remove unused data" does exactly that. 
+For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
 
 ![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
 
