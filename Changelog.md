@@ -73,3 +73,16 @@
 - Fixed minor bugs.
 
 ---------------
+
+1.3.0
+
+- Added Blender 4.2 compatibility.
+- Added compatibility with new Blender Extensions feature. You can install it (local way) into both Extensions or Add-ons.
+- Added new 'World Override' feature to Override Options.
+- Added "Use only View Layers" feature. Now Split Objects and View Layers features are completely separated from each other. So there is no need to split anything to use View Layers interface.
+- Added "Create Composition node" feature. Automatically create a node group with all layers already mixed, allowing to spend your time efficiently. (ex: if it contains all 3 Diffuse passes, it mixes them. If same with Glossy, it mix Diffuse and Glossy, and so on...)
+- Changed some Interface elements.
+- Fixed bug where selected View Layer changes to first one when collapsing/expanding collections.
+- Fixed minor bugs.
+
+---------------
