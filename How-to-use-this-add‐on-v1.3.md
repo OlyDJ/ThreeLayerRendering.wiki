@@ -39,17 +39,33 @@ Use this option in case of wrong domain (Geometry Nodes objects are not affected
 
 ### Foreground Settings
 
-We can scale the width of Foreground area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use it if you see wrong behavior on Foreground/Background areas. 
+We can scale "Foreground Width" area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use "Location Z" option if you see wrong behavior on Foreground/Background areas. 
 
 ![TLR_Doc_06](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f0951a91-7dd5-4e08-8dfd-614296565605)
 
+### Focus Settings
+
+Change Focus location X and Y, and scale X and Y. Both Z values have same purpose as in Foreground Settings. This options are animatable too, so we can adapt Focus on each camera. 
+
 ![TLR_Doc_08](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/00649f16-b181-4c6f-b558-be66181035ef)
+
+### Culling Settings
+
+This is the scene without Culling:
 
 ![TLR_Doc_09](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7b46e0c7-a992-4bff-82e7-679ad801267e)
 
+And this is with Culling enabled:
 
+![TLR_Doc_10](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3062ac85-c045-4f3b-9b3a-59c40b949de0)
 
+Just a moment after enabling Culling you will get smooth Blender interface (Depending on the project size, of course).
 
+![TLR_Doc_11](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/10fb19e6-0896-49e1-8035-284c1e22e8d5)
+
+We can now adjust the camera side width, the front side width, the location and the scale of the mask. And again, fully animatable.
+
+![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
 
