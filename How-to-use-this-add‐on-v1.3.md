@@ -81,13 +81,23 @@ Next we have the View Layers list. We can filter TLR layers with "Show only TLR 
 
 ![TLR_Doc_14](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7952c929-f055-4424-94f7-868501307008)
 
-"Move up" and "Move down" buttons appear under the list ONLY if "Show only TLR layers" is disabled. They let us to change View Layers order (Note that while changing all other options are gone, they will be back after "Applying" or "Cancel" new order).
+### Change View Layers order
+
+"Move up" and "Move down" buttons appear under the list ONLY if "Show only TLR layers" is disabled. With them we can change View Layers order (Note that while changing all other options are gone, they will be back after "Applying" or "Cancel" new order).
 
 ![TLR_Doc_15](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/ba0736d2-0f61-43fb-9c00-00d40f843a65)
 
 Depending on the amount of layers, and the project size, it can take a while to finish (over 60 secs in this project and computer).
 
 ![TLR_Doc_16](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0cc1a8b5-9861-450c-9a2c-ad795cb21e9c)
+
+Ok! For those of you that are newbies or with low experience: just do not look or interact with Outliner or Properties panels. 
+
+For the rest: remove or stretch those panels to get rid of the collections, objects, passes, etc. options. We don't need them anymore, and they will mess up your head. Believe me, I've been there for 2 weeks (And I created it!!).
+
+Back to the list... When you select an item, the next options will change accordingly. We can set passes for the selected item, without actually changing the current View Layer. 
+
+![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e)
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
 
