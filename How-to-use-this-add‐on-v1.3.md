@@ -127,6 +127,11 @@ After pressing it, we will have a Node Group (named as the image file) in the Co
 
 ![TLR_Doc_24](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c8a02383-ca5b-429c-9f6c-3563a14e2352)
 
+![TLR_Doc_25](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b7db14bd-9fba-4266-8bc9-6edd036f2df9)
+
+![TLR_Doc_26](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/effd91f7-5c86-4b50-8173-559c281a6ebe)
+
+![TLR_Doc_27](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/80208e3d-dccb-4bda-8d1c-40e63e89d8e0)
 
 
 Thats all!
