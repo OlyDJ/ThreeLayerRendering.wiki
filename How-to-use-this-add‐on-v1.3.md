@@ -67,7 +67,21 @@ We can now adjust the camera side width, the front side width, the location and 
 
 ## View Layers
 
+Enable View Layers feature anytime you want by pressing "Create View Layers" button. TLR will create a new View Layer for TLR Background, Foreground and Focus collections. They are already adjusted to "affect" and "holdout" each other.
+
 ![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
+
+View Layers settings now are visible, and we can start working with layers. First we have "Create View Layer from collection" (or objects) button. If you select a collection or an object (the clouds for example), this option will create a new View Layer with its name.
+
+Next we have the View Layers list. We can filter TLR layers with "Show only TLR layers" button. 
+
+All the items have buttons to "Exclude", "Open" and "Remove" ("Open" and "Remove" are only visible if the item is selected).
+
+![TLR_Doc_13](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/da1c2a22-ac40-426c-9668-a73edeb92b94)
+
+Depending on the amount of layers, and the project size, it can take a while to finish
+
+![TLR_Doc_14](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7952c929-f055-4424-94f7-868501307008)
 
 Once you end up splitting, enable View Layers, and press Create View Layers button. Background, Foreground and Focus View Layers will be created. You can now select any object or collection and press View Layer from Collection (or object), which will create a new one named as the collection or the active object. 
 
