@@ -2,6 +2,7 @@
 
 There is a known limitation after splitting objects. View Layers MUST be created BEFORE to close the project. Otherwise when opening it later, View Layers panels will be empty. 
 
+
 **QUESTION:**
 
 After splitting process, I don't see the focus area.
