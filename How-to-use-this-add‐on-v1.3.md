@@ -3,6 +3,8 @@ You must select Focus object and camera (or leave it blank and active camera wil
 
 ![TLR_Doc_00](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3d53ca28-4a57-46f8-9eed-75121e306a90)
 
+If you just want to use View Layers interface skip "Split Objects" section: [View Layers](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3#view-layers)
+
 ## Split Objects
 
 ![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
