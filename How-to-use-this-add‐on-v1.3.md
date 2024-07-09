@@ -131,13 +131,18 @@ After pressing it, we will have a Node Group (named as the image file) in the Co
 
 ![TLR_Doc_24](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c8a02383-ca5b-429c-9f6c-3563a14e2352)
 
-All layers had been mixed to compose the final image. This option is not finished yet, TLR v1.3 will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission, Environment and Ambient Occlusion.
+All layers had been mixed to compose the final image. Nodes of each layer are framed, and frames have different colors. Perfect point to start compositing. 
 
 ![TLR_Doc_25](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b7db14bd-9fba-4266-8bc9-6edd036f2df9)
 
+This option is not finished yet. Right now it mixes Ambient Occlusion pass. It will add Ambient Occlusion nodes at the right place.
+
 ![TLR_Doc_26](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/effd91f7-5c86-4b50-8173-559c281a6ebe)
+
+TLR v1.3 will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment.
 
 ![TLR_Doc_27](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/80208e3d-dccb-4bda-8d1c-40e63e89d8e0)
 
+Later versions will have some updates.
 
 Thats all!
