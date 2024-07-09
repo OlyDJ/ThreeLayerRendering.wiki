@@ -105,7 +105,7 @@ For the rest: remove or stretch those panels to get rid of the collections, obje
 
 Back to the list... When you select an item, the next options will change accordingly. We can set passes for the selected item, without actually changing the current View Layer. 
 
-![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e) ![TLR_Doc_18](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/e875a14c-93d2-4558-8869-7faeacb9b9e4)
+![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e)![TLR_Doc_18](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/e875a14c-93d2-4558-8869-7faeacb9b9e4)
 
 All passes settings are here, so the amount of time and system resources to configure an scene is way better.
  
@@ -119,7 +119,7 @@ All passes settings are here, so the amount of time and system resources to conf
 
 There are buttons to "Expand all" and "Collapse all" collections with children.
 
-![TLR_Doc_21](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/60fddafb-0d0d-456a-a1a3-e1aa9b402a56) ![TLR_Doc_22](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/26e19796-3670-4f5d-a0cd-4468205b83a9)
+![TLR_Doc_21](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/60fddafb-0d0d-456a-a1a3-e1aa9b402a56)![TLR_Doc_22](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/26e19796-3670-4f5d-a0cd-4468205b83a9)
 
 ### Create Composition node
 
@@ -130,6 +130,8 @@ Finally we have "Create Composition node" button. It needs at least the first im
 After pressing it, we will have a Node Group (named as the image file) in the Composition window.
 
 ![TLR_Doc_24](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c8a02383-ca5b-429c-9f6c-3563a14e2352)
+
+All layers had been mixed to compose the final image. This option is not finished yet, TLR v1.3 will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission, Environment and Ambient Occlusion.
 
 ![TLR_Doc_25](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b7db14bd-9fba-4266-8bc9-6edd036f2df9)
 
