@@ -69,7 +69,9 @@ We can now adjust the camera side width, the front side width, the location and 
 
 ## View Layers
 
-Enable View Layers feature anytime you want by pressing "Create View Layers" button. TLR will create a new View Layer for TLR Background, Foreground and Focus collections. They are already adjusted to "affect" and "holdout" each other.
+If "Split Objects" had been used, enable View Layers feature anytime you want by pressing "Create View Layers" button. TLR will create a new View Layer for TLR Background, Foreground and Focus collections. They are already adjusted to "affect" and "holdout" each other.
+
+Otherwise, after pressing "Just use View Layers" button TLR will create a new collection, and a new View Layer duplicating the current one. 
 
 ![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
 
@@ -101,8 +103,7 @@ For the rest: remove or stretch those panels to get rid of the collections, obje
 
 Back to the list... When you select an item, the next options will change accordingly. We can set passes for the selected item, without actually changing the current View Layer. 
 
-![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e)
-![TLR_Doc_18](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/e875a14c-93d2-4558-8869-7faeacb9b9e4)
+![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e)![TLR_Doc_18](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/e875a14c-93d2-4558-8869-7faeacb9b9e4)
 
 All passes settings are here, so the amount of time and system resources to configure an scene is way better.
  
