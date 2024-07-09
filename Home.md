@@ -61,6 +61,7 @@ Video Tutorial: https://youtu.be/FECkV_0sAl4
 ### Guides and Info
 
 - [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon-1.3)
 - [How to install this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
 
 ### Changelog
