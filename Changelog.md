@@ -86,3 +86,17 @@
 - Fixed minor bugs.
 
 ---------------
+
+1.4.0
+
+- Added Camera Culling feature to View Layers. In v1.3.0 it was available only with Split Objects.
+- "Create Composition node" creates groups for each mixed pass, instead of having a bunch of Mix nodes.
+- "Create Composition node" creates a group with all mix nodes, so cleaner.
+- "Create Composition node" creates a group with Ambient Occlusion nodes, so even more clean.
+- "Create Composition node" creates a group with Denoise nodes.
+- Changed Split Settings panel to only show up if selected object has no Geometry Nodes. Because it only affects that kind of objects. 
+- Fixed bug where objects with Geometry Nodes doesn't show at all if there were not processed with "Smart Geometry Nodes" option enabled. 
+- Fixed Environment pass location order in "Create Composition node". Now it is the first one.
+- Fixed Denoise node location order in "Create Composition node". Now it is the last one.
+
+---------------
