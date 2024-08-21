@@ -11,30 +11,16 @@ TLR splits meshes, surfaces, meta-balls and texts. For objects with Geometry Nod
 ### Features
 
 Support for Blender 4 +
-
 - Splits geometry into 3 different layers (Background, Foreground and Focus).
 - Creates View Layers for each one automatically.
-- Custom camera, or active camera (with timeline markers).
-- Option Smart Geo Nodes, for objects with geometry nodes and Instances On Points nodes in root of the node tree (It will save a lot of resources and improve performance, if that's the case).
-- Option to change the mask domain (Point, Edge, Face, Spline and Instance) for objects with GN and without Instances On Points in the root.
-- Option to change Foreground width.
-- Option to change Focus object location, rotation and scale. (Use this settings, do not try to move TLR Focus object manually!)
-- Option to change Masks Z location (which depending on the total height of your scene can be useful).
-- Option to create a new View Layer for selected objects or active collection with just one click (recursive collections included).
-- Interface to switch between View Layers options directly, without actually change the active View Layer (which is time and resource saving, depending on the project).
-- Option to exclude View Layers directly.
-- Option to set Active View Layer.
-- Option to remove View Layers.
-- Option to change View Layer passes directly.
-- Change Exclude, Hide In Viewport, Holdout and Only Indirect of any collection directly.
-- Option to show only TLR View Layers.
-- Option to show only TLR collections.
-- Camera Culling option (Initial state).
-- Culling Start and End Area Width options.
-- Culling Area Location options.
-- Culling Area Scale options.
-- Culling Mask Z Location (in case of glitches just set this to a higher value).
-- Option to change View Layers order. While changing them, every other settings will be hided.
+- Create new View Layer for selected objects or active collection with just one click (recursive collections included).
+- Interface to switch between View Layers options directly, without actually change the active View Layer (which is time and resource saving).
+- Change View Layer passes directly.
+- Change Exclude, Hide In Viewport, Holdout and Only Indirect of any collection directly for selected View Layer.
+- Camera Culling.
+- Change View Layers order.
+- Automatic Composition Node from scene. Create a composition node group, and mix all layers and passes in the given order inside of it. 
+- Automatic Composition Node from EXR files. YES!!! Select a MultiLayer EXR file, set correct order for layers and save a lot of time by pressing just one button.
 
 
 ### Why I created TLR?
