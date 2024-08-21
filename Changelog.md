@@ -100,3 +100,30 @@
 - Fixed Denoise node location order in "Create Composition node". Now it is the last one.
 
 ---------------
+
+V1.5.0
+
+- "Split Objects" rewrited from scratch.
+- Code optimized. "Split Objects" process 5-8% faster.
+- Now TLR detects object's type. So it doesn´t matter if selected collection contains meshes, curves, Geometry Nodes "Instance on points" nodes, cameras, etc.. It will process each object with it's own method. This means there is no need to have your objects organized by type (which I do not recommend, organization is key!).
+- Added options to set to new View Layer as Indirect Only and Holdout (Shadow Catcher on next release).
+- Added automatic EXR Layers detection to "Create Composition Node". Before, it was conditioned by project settings. Now it relies only in EXR image file.
+- Added "Open EXR file" option to "Create Composition Node". Before, it checked Blender's output file, now it doesn't matter if your project has 2 layers and the EXR file has 10. It will process EXR layers only.
+- Added "Open EXR file" automatic sequence Start/End frames detection.
+- Added "Open EXR file" Layers List to change its Layers order before "Create Composition Node".
+- Added "Remove EXR file" to reset the values.
+- Added "Create Light Correction node" option.
+- Added "Create Vignette node" option.
+- Added "Create Glare node" option.
+- Added confirmation popup to operators.
+- "Create Composition Node" now has its own panel.
+- Fixed "Split Settings" panel being visible if selected object is not inside TLR collection. Because that setting only affects processed mesh objects.
+- Fixed "Create Composition Node" bug where if the layer in the project doesn't exists in rendered image now it shows an error.
+- Changed "Split Objects" button to recognize objects type inside selected collection.
+- Removed "Remove View Layer" option if it was created with TLR. Do not remove them manually!!, otherwise TLR will not work as expected.
+- Changed preferences addons variable to match Extensions Guidelines.
+- Changed objects references to match Extensions Guidelines.
+
+RELEASE NOTE:
+Reading EXR files layers, supposedly, it may be simple (in Image nodes we find "Layer", with a list of them), but I've not found any reference (No matter where I search for that list). So in order to have the ability to auto compose any EXR file, I must force an error in the image node "Layer" option. Once the error pops up (ironically with the list I'm looking for) I can get that error Info to extract the mentioned list.
+It is explained in the popup when you press "Find Image Layers" button. An error shows up, just press "Prepare Image Layers" button and you're good to go.
