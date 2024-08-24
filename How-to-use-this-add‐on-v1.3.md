@@ -27,7 +27,7 @@ You can process any type of object at the same time, TLR will process each objec
 
 ![TLR_Doc_04](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/6ac28ae8-0c8c-4747-a62d-0e4ec40f2a8b)
 
-On the first "Split Objects" process, you will see some new panels. 
+On the first "Split Objects" process, you will see some new panels (Split, Foreground, Focus and Culling settings). 
 
 This is basically what is happening right now:
 
