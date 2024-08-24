@@ -128,18 +128,22 @@ There are buttons to "Expand all" and "Collapse all" collections with children.
 Finally we have "Create Composition node" panel. 
 There are 2 ways to use this feature:
 
-1. Render at least the first image of the animation. TLR will detect it and it will show up "Create Composition node" button. 
-NOTE: Rendered image must have same layers as project. And the order is taken from View Layers order.
+1. Render at least the first image of the animation.
 
 2. Or (in any project, even a new one) press "Just use View Layers" button, and select first EXR sequence image you want to compose in "Composition Node" panel. Then press "Find image layers" button, and TLR will show up selected image layers list. You can change the order if you want.
 
-#### Render first image method
-
 ![TLR_Doc_1 5 1_28](https://github.com/user-attachments/assets/38f47cec-fcf7-4d98-93d6-ed10c2730e98)
 
-After pressing it, we will have a Node Group (named as the image file) in the Composition window.
+#### Render first image method
 
-![TLR_Doc_24](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c8a02383-ca5b-429c-9f6c-3563a14e2352)
+You must render at least first image of your sequence, TLR will detect it and it will show up "Create Composition node" button. 
+NOTE: Rendered image must have same layers as project. And the order is taken from View Layers order.
+
+![TLR_Doc_1 5 1_29](https://github.com/user-attachments/assets/0b39b88e-fd0d-41ea-8dcd-016218f7ade7)
+
+After pressing it, you can select if you want to create "Light Correction node", "Glare node" and/or "Vignette node". Those nodes will be at the end, affecting all layers.
+
+![TLR_Doc_1 5 1_30](https://github.com/user-attachments/assets/2788aefb-8f04-4a86-9f9e-7cab6ebe0b9a)
 
 All layers had been mixed to compose the final image. Nodes of each layer are framed, and frames have different colors. Perfect point to start compositing. 
 
