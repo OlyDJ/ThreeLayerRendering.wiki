@@ -123,7 +123,7 @@ There are buttons to "Expand all" and "Collapse all" collections with children.
 
 ![TLR_Doc_21](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/60fddafb-0d0d-456a-a1a3-e1aa9b402a56)![TLR_Doc_22](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/26e19796-3670-4f5d-a0cd-4468205b83a9)
 
-### Create Composition node
+## Create Composition node
 
 Finally we have "Create Composition node" panel. 
 There are 2 ways to use this feature:
