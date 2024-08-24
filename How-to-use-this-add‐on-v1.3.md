@@ -125,9 +125,17 @@ There are buttons to "Expand all" and "Collapse all" collections with children.
 
 ### Create Composition node
 
-Finally we have "Create Composition node" button. It needs at least the first image of the animation to be already rendered. It must have exact Output File path. And current project must have the same number of View Layers, names included, as the rendered image.
+Finally we have "Create Composition node" panel. 
+There are 2 ways to use this feature:
 
-![TLR_Doc_23](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/2f097f3c-d941-499f-b0d4-6154d75c25c7)
+1. Render at least the first image of the animation. TLR will detect it and it will show up "Create Composition node" button. 
+NOTE: Rendered image must have same layers as project. And the order is taken from View Layers order.
+
+2. Or (in any project, even a new one) press "Just use View Layers" button, and select first EXR sequence image you want to compose in "Composition Node" panel. Then press "Find image layers" button, and TLR will show up selected image layers list. You can change the order if you want.
+
+#### Render first image method
+
+![TLR_Doc_1 5 1_28](https://github.com/user-attachments/assets/38f47cec-fcf7-4d98-93d6-ed10c2730e98)
 
 After pressing it, we will have a Node Group (named as the image file) in the Composition window.
 
