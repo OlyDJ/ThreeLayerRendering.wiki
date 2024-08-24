@@ -173,6 +173,12 @@ Then press "Find image layers" button, and TLR will show up selected image layer
 
 ![TLR_Doc_1 5 1_35](https://github.com/user-attachments/assets/80fd8124-5222-4b51-aa65-a090593b7c78)
 
+
+![TLR_Doc_1 5 1_36](https://github.com/user-attachments/assets/8331ea81-fef7-41c1-83c0-a9c4fdece63b)
+![TLR_Doc_1 5 1_37](https://github.com/user-attachments/assets/66c57069-d7ca-4cbd-952f-6ba9733f17f5)
+![TLR_Doc_1 5 1_38](https://github.com/user-attachments/assets/82ce38f1-200c-4b4d-927f-babc1ba17e70)
+![TLR_Doc_1 5 1_39](https://github.com/user-attachments/assets/0274dd8f-a326-432f-be48-7649233599df)
+
 Thats all!
 
 
