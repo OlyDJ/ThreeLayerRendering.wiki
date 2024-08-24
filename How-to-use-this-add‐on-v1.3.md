@@ -145,9 +145,13 @@ After pressing it, you can select if you want "Light Correction node", "Glare no
 
 ![TLR_Doc_1 5 1_30](https://github.com/user-attachments/assets/2788aefb-8f04-4a86-9f9e-7cab6ebe0b9a)
 
-Now in Composition Editor you will find a group named as the rendered image. All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
+Now in Composition Editor you will find a group named as the rendered image.
 
 ![TLR_Doc_1 5 1_31](https://github.com/user-attachments/assets/18315cab-0ee6-4bf8-aa68-0298accda499)
+
+All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
+
+![TLR_Doc_1 5 1_32](https://github.com/user-attachments/assets/e6eece33-b989-4d09-9366-6b731c66fdf3)
 
 This option is not finished yet. Right now it mixes Ambient Occlusion pass. It will add Ambient Occlusion nodes at the right place.
 
