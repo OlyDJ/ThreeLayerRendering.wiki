@@ -130,7 +130,7 @@ There are 2 ways to use this feature:
 
 1. Render at least the first image of the animation.
 
-2. Or (in any project, even a new one) press "Just use View Layers" button, and select first EXR sequence image you want to compose in "Composition Node" panel. Then press "Find image layers" button, and TLR will show up selected image layers list. You can change the order if you want.
+2. Or (in any project, even a new one) select the first image of an EXR sequence you want to compose.
 
 ![TLR_Doc_1 5 1_28](https://github.com/user-attachments/assets/38f47cec-fcf7-4d98-93d6-ed10c2730e98)
 
@@ -141,13 +141,13 @@ NOTE: Rendered image must have same layers as project. And the order is taken fr
 
 ![TLR_Doc_1 5 1_29](https://github.com/user-attachments/assets/0b39b88e-fd0d-41ea-8dcd-016218f7ade7)
 
-After pressing it, you can select if you want to create "Light Correction node", "Glare node" and/or "Vignette node". Those nodes will be at the end, affecting all layers.
+After pressing it, you can select if you want "Light Correction node", "Glare node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
 
 ![TLR_Doc_1 5 1_30](https://github.com/user-attachments/assets/2788aefb-8f04-4a86-9f9e-7cab6ebe0b9a)
 
-All layers had been mixed to compose the final image. Nodes of each layer are framed, and frames have different colors. Perfect point to start compositing. 
+Now in Composition Editor you will find a group named as the rendered image. All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
 
-![TLR_Doc_25](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b7db14bd-9fba-4266-8bc9-6edd036f2df9)
+![TLR_Doc_1 5 1_31](https://github.com/user-attachments/assets/18315cab-0ee6-4bf8-aa68-0298accda499)
 
 This option is not finished yet. Right now it mixes Ambient Occlusion pass. It will add Ambient Occlusion nodes at the right place.
 
@@ -160,3 +160,7 @@ TLR v1.3 will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and
 Later versions will have some updates.
 
 Thats all!
+
+
+
+press "Just use View Layers" button, and select first EXR sequence image you want to compose in "Composition Node" panel. Then press "Find image layers" button, and TLR will show up selected image layers list. You can change the order if you want.
