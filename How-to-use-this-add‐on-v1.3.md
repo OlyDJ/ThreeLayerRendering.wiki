@@ -155,6 +155,8 @@ All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Dire
 
 This option is not finished yet. Right now it mixes Ambient Occlusion pass. It will add Ambient Occlusion nodes at the right place.
 
+![TLR_Doc_1 5 1_33](https://github.com/user-attachments/assets/d7358eef-3bac-436b-8ea9-75f0d96ef0f9)
+
 ![TLR_Doc_26](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/effd91f7-5c86-4b50-8173-559c281a6ebe)
 
 TLR v1.3 will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment.
