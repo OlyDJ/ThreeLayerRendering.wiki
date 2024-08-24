@@ -134,7 +134,7 @@ There are 2 ways to use this feature:
 
 ![TLR_Doc_1 5 1_28](https://github.com/user-attachments/assets/38f47cec-fcf7-4d98-93d6-ed10c2730e98)
 
-#### Render first image method
+### Render first image method
 
 You must render at least first image of your sequence, TLR will detect it and it will show up "Create Composition node" button. 
 NOTE: Rendered image must have same layers as project. And the order is taken from View Layers order.
@@ -163,7 +163,7 @@ TLR will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Tran
 
 This image shows the nodes, but from TLR 1.4 they are grouped.
 
-#### Select EXR image method
+### Select EXR image method
 
 On any project, even a new one, press "Just use View Layers" button and select first EXR sequence image you want to compose in "Composition Node" panel.
 
