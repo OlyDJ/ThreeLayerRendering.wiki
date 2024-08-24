@@ -21,7 +21,9 @@ Now select the objects or a collection you want to split (for this example I wil
 
 As you can see, selected collection had been disabled, and TLR has created a new collection. Inside of it, there are 4 objects (TLR internal objects) and 3 collections (Background, Focus and Foreground). Inside all of them, we find the selected collection.
 
-Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. TLR will determine if it can process them with "Smart Geometry Nodes" option, and it will be available only for those. 
+Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. 
+
+You can process any type of object at the same time, TLR will process each object with its own method. But always try to keep your scene organized, is key!
 
 ![TLR_Doc_04](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/6ac28ae8-0c8c-4747-a62d-0e4ec40f2a8b)
 
