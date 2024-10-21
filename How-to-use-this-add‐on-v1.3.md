@@ -173,7 +173,7 @@ You can change the order if you want.
 
 ![TLR_Doc_1 5 1_36](https://github.com/user-attachments/assets/8331ea81-fef7-41c1-83c0-a9c4fdece63b)
 
-Press "Create Composition node" button, and Effects nodes you want to add.
+Press "Create Composition node" button, and select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
 
 ![TLR_Doc_1 5 1_37](https://github.com/user-attachments/assets/66c57069-d7ca-4cbd-952f-6ba9733f17f5)
 
