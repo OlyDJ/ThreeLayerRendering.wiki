@@ -143,7 +143,7 @@ NOTE: Rendered image must have same layers as project. And the order is taken fr
 
 After pressing it, you can select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
 
-![TLR_Doc_1 5 1_30](https://github.com/user-attachments/assets/2788aefb-8f04-4a86-9f9e-7cab6ebe0b9a)
+![TLR_Doc_28](https://github.com/user-attachments/assets/f3def35a-2a35-442e-b0c3-9b81fbc84064)
 
 Now in Composition Editor you will find a group named as the rendered image.
 
@@ -155,13 +155,11 @@ All layers and its passes (Diffuse, Glossy, Transmission, including Direct, Indi
 
 Effect nodes have some basic settings (there will be more Effect nodes in future releases).
 
-![TLR_Doc_1 5 1_33](https://github.com/user-attachments/assets/d7358eef-3bac-436b-8ea9-75f0d96ef0f9)
+![TLR_Doc_29](https://github.com/user-attachments/assets/f2f07459-4928-47ac-911b-e76bb21e62fa)
 
 TLR will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment of each layer if they exists.
 
-![TLR_Doc_27](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/80208e3d-dccb-4bda-8d1c-40e63e89d8e0)
-
-This image shows the nodes, but from TLR 1.4 they are grouped.
+![TLR_Doc_30](https://github.com/user-attachments/assets/78d3c8c1-709a-44eb-a28a-96b2be2a0866)
 
 ### Select EXR image method
 
@@ -175,7 +173,7 @@ You can change the order if you want.
 
 Press "Create Composition node" button, and select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
 
-![TLR_Doc_1 5 1_37](https://github.com/user-attachments/assets/66c57069-d7ca-4cbd-952f-6ba9733f17f5)
+![TLR_Doc_28](https://github.com/user-attachments/assets/f3def35a-2a35-442e-b0c3-9b81fbc84064)
 
 Now in Composition Editor you will find a group named as the rendered image. All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
 
@@ -183,13 +181,11 @@ Now in Composition Editor you will find a group named as the rendered image. All
 
 Effect nodes have some basic settings (there will be more Effect nodes in future releases).
 
-![TLR_Doc_1 5 1_39](https://github.com/user-attachments/assets/0274dd8f-a326-432f-be48-7649233599df)
+![TLR_Doc_29](https://github.com/user-attachments/assets/f2f07459-4928-47ac-911b-e76bb21e62fa)
 
 TLR will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment of each layer if they exists.
 
-![TLR_Doc_27](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/80208e3d-dccb-4bda-8d1c-40e63e89d8e0)
-
-This image shows the nodes, but from TLR 1.4 they are grouped.
+![TLR_Doc_30](https://github.com/user-attachments/assets/55042ada-2c72-45d4-8b13-b44656bc87d1)
 
 Thats all!
 
