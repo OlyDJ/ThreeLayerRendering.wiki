@@ -1,12 +1,12 @@
 # Three Layer Render
 
-1.0.0
+### V1.0.0
 
 - Initial release.
 
 ---------------
 
-1.0.1
+### V1.0.1
 
 - Fixed: Blender crashes randomly when opening Blend files that have TLR enabled.
 - Minor fixes.
@@ -16,7 +16,7 @@
 
 ---------------
 
-1.0.2
+### V1.0.2
 
 - Added Camera Culling option (Initial state).
 - Added Culling Start and End Area Width options.
@@ -26,13 +26,13 @@
 
 ---------------
 
-1.0.3
+### V1.0.3
 
 - Fixed Camera Culling first state. Camera Culling is now disabled by default. 
 
 ---------------
 
-1.0.4
+### V1.0.4
 
 - Fixed minor bugs.
 - Added Change View Layers order option. While changing them, every other settings will be hided. 
@@ -41,14 +41,14 @@
 
 ---------------
 
-1.0.5
+### V1.0.5
 
 - Fixed Culling Mask object repeated for each selected object. 
 - Fixed new collection sometimes excluded when creating "New View Layer from Collection".
 
 ---------------
 
-1.1.0
+### V1.1.0
 
 - Fixed Camera Culling mask location.
 - Camera Culling now affects meshes.
@@ -59,7 +59,7 @@
 
 ---------------
 
-1.2.0
+### V1.2.0
 
 - Added Cryptomatte passes.
 - Added Shader AOVs passes.
@@ -74,7 +74,7 @@
 
 ---------------
 
-1.3.0
+### V1.3.0
 
 - Added Blender 4.2 compatibility.
 - Added compatibility with new Blender Extensions feature. You can install it (local way) into both Extensions or Add-ons.
@@ -87,7 +87,7 @@
 
 ---------------
 
-1.4.0
+### V1.4.0
 
 - Added Camera Culling feature to View Layers. In v1.3.0 it was available only with Split Objects.
 - "Create Composition node" creates groups for each mixed pass, instead of having a bunch of Mix nodes.
@@ -101,7 +101,7 @@
 
 ---------------
 
-V1.5.0
+### V1.5.0
 
 - "Split Objects" re-writed from scratch.
 - Code optimized. "Split Objects" process 5-8% faster.
@@ -130,7 +130,7 @@ It is explained in the popup when you press "Find Image Layers" button. An error
 
 ---------------
 
-V1.5.1
+### V1.5.1
 
 - Fixed "Vignette node" initial temperature color. Just a little darker. 
 - "Composition Node" from EXR files had been rewritted from scratch. There is no need to force an error anymore and now it works in Windows properly. Still not founded a "normal" way to get Layers from EXR files...
@@ -139,7 +139,7 @@ V1.5.1
 
 ---------------
 
-V1.5.2
+### V1.5.2
 
 - Fixed "Composition Node" bug where TLR fails if not EXR file selected.
 
@@ -150,7 +150,7 @@ There are 2 ways to use this option:
 
 ---------------
 
-V1.5.3
+### V1.5.3
 
 - Added "Collection Hide on Viewport" and "Collection Hide on Render" options to Collections List (just to have more control over collections).
 - Added "Create Lens Distortion node" to Composition Effects. You can control ellipse mask position and scale, Distortion and Dispersion.
