@@ -41,6 +41,10 @@ Gumroad: [https://oliviercrespo.gumroad.com/l/ThreeLayerRendering](https://olivi
 
 Video Tutorial: https://youtu.be/FECkV_0sAl4
 
+Short Tutorial - Change View Layers order: https://youtube.com/shorts/Uw2lM0B-03M?feature=share
+
+Short Tutorial - Auto-compose EXR Multilayer files: https://youtube.com/shorts/krY0iJlPTRg?feature=share
+
 
 ## Documentation
 
