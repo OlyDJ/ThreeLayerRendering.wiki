@@ -103,9 +103,9 @@
 
 V1.5.0
 
-- "Split Objects" rewrited from scratch.
+- "Split Objects" re-writed from scratch.
 - Code optimized. "Split Objects" process 5-8% faster.
-- Now TLR detects object's type. So it doesn´t matter if selected collection contains meshes, curves, Geometry Nodes "Instance on points" nodes, cameras, etc.. It will process each object with it's own method. This means there is no need to have your objects organized by type (which I do not recommend, organization is key!).
+- Now TLR detects object's type. So it does not matter if selected collection contains meshes, curves, Geometry Nodes "Instance on points" nodes, cameras, etc.. It will process each object with it's own method. This means there is no need to have your objects organized by type (which I do not recommend, organization is key!).
 - Added options to set to new View Layer as Indirect Only and Holdout (Shadow Catcher on next release).
 - Added automatic EXR Layers detection to "Create Composition Node". Before, it was conditioned by project settings. Now it relies only in EXR image file.
 - Added "Open EXR file" option to "Create Composition Node". Before, it checked Blender's output file, now it doesn't matter if your project has 2 layers and the EXR file has 10. It will process EXR layers only.
@@ -127,3 +127,43 @@ V1.5.0
 RELEASE NOTE:
 Reading EXR files layers, supposedly, it may be simple (in Image nodes we find "Layer", with a list of them), but I've not found any reference (No matter where I search for that list). So in order to have the ability to auto compose any EXR file, I must force an error in the image node "Layer" option. Once the error pops up (ironically with the list I'm looking for) I can get that error Info to extract the mentioned list.
 It is explained in the popup when you press "Find Image Layers" button. An error shows up, just press "Prepare Image Layers" button and you're good to go.
+
+---------------
+
+V1.5.1
+
+- Fixed "Vignette node" initial temperature color. Just a little darker. 
+- "Composition Node" from EXR files had been rewritted from scratch. There is no need to force an error anymore and now it works in Windows properly. Still not founded a "normal" way to get Layers from EXR files...
+- Now when Composition node is created, current frame is setted to sequence start frame.
+
+
+---------------
+
+V1.5.2
+
+- Fixed "Composition Node" bug where TLR fails if not EXR file selected.
+
+"Composition Node" NOTE:
+There are 2 ways to use this option:
+1. Render first image of your scene, and TLR will detect it and show up "Create Composition node" button.
+2. Or (in any project, even a new one) press "Just use View Layers" button, and select first EXR sequence image in "Composition Node" panel. Then press "Find image layers" button, and TLR will show up selected image layers list. Change the order if you want, and press "Create Composition node" button.
+
+---------------
+
+V1.5.3
+
+- Added "Collection Hide on Viewport" and "Collection Hide on Render" options to Collections List (just to have more control over collections).
+- Added "Create Lens Distortion node" to Composition Effects. You can control ellipse mask position and scale, Distortion and Dispersion.
+- Added "Create Tonemap node" to Composition Effects. You can control all 4 settings of tonemap node.
+- Added "Create Film Grain node" to Composition Effects. It has 2 outputs: Image and Procedural. If you have your own film grain movie, select it in the Image node, and use Image output. You can control exposure value to enhance it. Procedural Grain is the output by default, and you can control Exposure, Noise Distortion, Noise Size and Noise Nabla.
+- "Create Composition nodes": Now when user selects an EXR image, View Layers list appears instantly (There is no need to press "Find View Layers" button, so it had been removed).
+- "Create Composition nodes": Now you don't need to enable View Layers in order to auto-compose EXR files. Composition Nodes panel is always present.
+- "Create Composition nodes": Added Brightness/Contrast node to Ambient Occlusion node. Easy to adjust it now.
+- Fixed TLR errors at the beginning if there is no camera in the scene.
+- Added missing Info Reports in operators.
+- Added more info to descriptions.
+ 
+NOTE:
+Create Composition nodes. After select an EXR image, if you don't see any layer in the list, move the cursor over TLR Composition Nodes panel to refresh it.
+
+
