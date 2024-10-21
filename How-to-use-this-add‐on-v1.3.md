@@ -141,7 +141,7 @@ NOTE: Rendered image must have same layers as project. And the order is taken fr
 
 ![TLR_Doc_1 5 1_29](https://github.com/user-attachments/assets/0b39b88e-fd0d-41ea-8dcd-016218f7ade7)
 
-After pressing it, you can select if you want "Light Correction node", "Glare node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
+After pressing it, you can select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
 
 ![TLR_Doc_1 5 1_30](https://github.com/user-attachments/assets/2788aefb-8f04-4a86-9f9e-7cab6ebe0b9a)
 
@@ -149,7 +149,7 @@ Now in Composition Editor you will find a group named as the rendered image.
 
 ![TLR_Doc_1 5 1_31](https://github.com/user-attachments/assets/18315cab-0ee6-4bf8-aa68-0298accda499)
 
-All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
+All layers and its passes (Diffuse, Glossy, Transmission, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
 
 ![TLR_Doc_1 5 1_32](https://github.com/user-attachments/assets/e6eece33-b989-4d09-9366-6b731c66fdf3)
 
@@ -165,11 +165,7 @@ This image shows the nodes, but from TLR 1.4 they are grouped.
 
 ### Select EXR image method
 
-On any project, even a new one, press "Just use View Layers" button and select first EXR sequence image you want to compose in "Composition Node" panel.
-
-![TLR_Doc_1 5 1_34](https://github.com/user-attachments/assets/63c6d6c5-6958-437a-9262-05bf34b6bd49)
-
-Then press "Find image layers" button, and TLR will show up selected image layers list.
+On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
 
 ![TLR_Doc_1 5 1_35](https://github.com/user-attachments/assets/80fd8124-5222-4b51-aa65-a090593b7c78)
 
