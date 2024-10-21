@@ -5,6 +5,8 @@ You must select Focus object and camera (or leave it blank and active camera wil
 
 If you just want to use View Layers interface skip "Split Objects" section: [View Layers](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3#view-layers)
 
+Or if you just want to auto-compose EXR files skip "Split Objects" and "View Layers" sections: [Composition Nodes](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3#create-composition-node)
+
 ## Split Objects
 
 ![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
