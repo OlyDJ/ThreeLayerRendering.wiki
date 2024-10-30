@@ -166,4 +166,27 @@ There are 2 ways to use this option:
 NOTE:
 Create Composition nodes. After select an EXR image, if you don't see any layer in the list, move the cursor over TLR Composition Nodes panel to refresh it.
 
+---------------
+
+### V1.5.4
+
+- Fixed "Create Composition nodes" Film Grain and Vignette effects buttons bug.
+- Fixed Tonemap, Lens Distortion and Film Grain bug where if the other effects are disabled, this nodes doesn't have a new frame as parent.
+
+---------------
+
+### V1.5.5
+
+- Fixed bug where after selecting an EXR image to create Compositing Nodes, when undo all the steps, there are 2 nodes that had not been removed, and causes an error if you try again selecting an EXR image.
+- Fixed bug where Blender resolution does not change after creating Compositing Nodes when loading an EXR image.
+- Added "Create Bleach Bypass node" to Composition Effects. You can control Amount, Color Correction, Contrast, Highlights, Fine Highlights, Black Level and White Level.
+- Added "Create Soft Knee node" to Composition Effects. You can control Soften.
+- Added "Create Blur node" to Composition Effects. You can control Amount, Blur Amount and Blur Size.
+- Added "Create Highlights Halo node" to Composition Effects. You can control Amount, Highlights Mask, halo Intensity, Halo Blur and Halo Color.
+- Added "Create White Balance node" to Composition Effects. You can control Amount and White Level.
+- Added "Create Color Balance node" to Composition Effects. You can control Amount, Lift, Gamma and Gain.
+- Added "Enable all effects" and "Disable all effects" buttons, just to speed up a little the workflow.
+- Added a new panel in Compositing Editor. Select any TLR node and all options from each node inside of it (those that can not be showed in the TLR node) will be available in the panel. For example: any Boolean property from a node.
+- Added Documentation panel. Links to Documentation and Video tutorials. There is a switch in the panel to hide it (You can enable it again from Blender Preferences - Add-ons)
+
 
