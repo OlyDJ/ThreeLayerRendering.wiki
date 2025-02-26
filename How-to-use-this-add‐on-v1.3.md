@@ -139,6 +139,7 @@ There are 2 ways to use this feature:
 ### Render first image method
 
 Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties:
+
 ![OpenEXR-MultiLayer-Highlight](https://github.com/user-attachments/assets/723b489c-3737-4d05-a9a1-98864737d0d5)
 
 Setting a (lossless) compression codec is recommended, but not required.
