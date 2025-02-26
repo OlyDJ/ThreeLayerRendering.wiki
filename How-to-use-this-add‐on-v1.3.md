@@ -138,8 +138,13 @@ There are 2 ways to use this feature:
 
 ### Render first image method
 
-You must render at least first image of your sequence, TLR will detect it and it will show up "Create Composition node" button. 
-NOTE: Rendered image must have same layers as project. And the order is taken from View Layers order.
+Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties:
+![OpenEXR-MultiLayer-Highlight](https://github.com/user-attachments/assets/723b489c-3737-4d05-a9a1-98864737d0d5)
+
+Setting a (lossless) compression codec is recommended, but not required.
+
+Once at least the first frame of an animation is rendered, TLR will detect it and enable the "Create Composition node" button. 
+NOTE: Rendered image must have the same layers as your project. And the order is taken from View Layers order.
 
 ![TLR_Doc_1 5 1_29](https://github.com/user-attachments/assets/0b39b88e-fd0d-41ea-8dcd-016218f7ade7)
 
