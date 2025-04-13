@@ -1,5 +1,25 @@
 # Three Layer Render
 
+### V1.6.0
+
+- Added interactive support to Select and Remove View Layers buttons (There is no need to select the one you want to remove or open first).
+- Added interactive support to Collapse/Expand single collection buttons (There is no need to select the one you want to collapse or expand first).
+- Added (or fixed, if you will) "Rename View Layers" option to View Layers list. Now you can change View Layers names from Blender or from TLR View Layers list directly.
+- Added (or fixed, if you will) "Rename Collections" option to Collections list. Now you can change collections names from Blender or from TLR Collections list directly.
+- Fixed bug where Blender crashes when switching to a scene with TLR enabled.
+- Fixed bug where Blender shows an error (it still works) when creating a View Layer from an object. 
+- Fixed bug where TLR fails to create New View Layer from an object. 
+- Fixed bug where Remove Culling objects does not remove the actual item on the list.
+- Changed Culling objects items list (when the object is a collection). Now the objects are shown under its parent collection.
+- Added some icons to panels and buttons.
+- Removed unnecessary rows and labels.
+- Moved View Layers sort buttons to the right of the list.
+- Moved Collections sort buttons to the right of the list.
+	
+NOTE: Thanks to Zentheon, he discover some bugs and requested "Rename View Layers" feature.
+
+---------------
+
 ### V1.0.0
 
 - Initial release.
@@ -189,24 +209,6 @@ Create Composition nodes. After select an EXR image, if you don't see any layer 
 - Added a new panel in Compositing Editor. Select any TLR node and all options from each node inside of it (those that can not be showed in the TLR node) will be available in the panel. For example: any Boolean property from a node.
 - Added Documentation panel. Links to Documentation and Video tutorials. There is a switch in the panel to hide it (You can enable it again from Blender Preferences - Add-ons)
 
----------------
 
-### V1.6.0
-
-- Added interactive support to Select and Remove View Layers buttons (There is no need to select the one you want to remove or open first).
-- Added interactive support to Collapse/Expand single collection buttons (There is no need to select the one you want to collapse or expand first).
-- Added (or fixed, if you will) "Rename View Layers" option to View Layers list. Now you can change View Layers names from Blender or from TLR View Layers list directly.
-- Added (or fixed, if you will) "Rename Collections" option to Collections list. Now you can change collections names from Blender or from TLR Collections list directly.
-- Fixed bug where Blender crashes when switching to a scene with TLR enabled.
-- Fixed bug where Blender shows an error (it still works) when creating a View Layer from an object. 
-- Fixed bug where TLR fails to create New View Layer from an object. 
-- Fixed bug where Remove Culling objects does not remove the actual item on the list.
-- Changed Culling objects items list (when the object is a collection). Now the objects are shown under its parent collection.
-- Added some icons to panels and buttons.
-- Removed unnecessary rows and labels.
-- Moved View Layers sort buttons to the right of the list.
-- Moved Collections sort buttons to the right of the list.
-	
-NOTE: Thanks to Zentheon, he discover some bugs and requested "Rename View Layers" feature.
 
 
