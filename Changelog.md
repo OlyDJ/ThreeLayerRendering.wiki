@@ -1,5 +1,15 @@
 # Three Layer Render
 
+### V1.6.1
+
+- Added: Full compatibility with Blender 4.5+.
+- Fixed: Foreground objects are not affected by Camera Culling.
+- Fixed: View Layers changes to wrong names automatically, while Split Objects is active.
+- Fixed: View Layers order working unexpectedly in some situations.
+- Changed method View Layers are renamed in TLR List.
+
+---------------
+
 ### V1.6.0
 
 - Added interactive support to Select and Remove View Layers buttons (There is no need to select the one you want to remove or open first).
