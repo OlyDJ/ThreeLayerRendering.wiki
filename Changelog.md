@@ -1,5 +1,20 @@
 # Three Layer Render
 
+### v1.6.3:
+
+- Added: Blender 5.1 compatibility.
+- Fixed: Blender 5.0 error when enabling View Layers option on some situations.
+
+---------------
+
+### v1.6.2:
+
+- Added: Blender 5+ compatibility.
+- Fixed: Blender 4.5 bugs with Create Composition Nodes
+- Fixed: Blender 4.4 bugs with Create Composition Nodes
+
+---------------
+
 ### V1.6.1
 
 - Added: Full compatibility with Blender 4.5+.
@@ -30,51 +45,26 @@ NOTE: Thanks to Zentheon, he discover some bugs and requested "Rename View Layer
 
 ---------------
 
-### V1.0.0
+### V1.5.5
 
-- Initial release.
-
----------------
-
-### V1.0.1
-
-- Fixed: Blender crashes randomly when opening Blend files that have TLR enabled.
-- Minor fixes.
-- Added "recursive collections" to View Layer from Collection option. Now all collections inside selected one will be created too.
-- Added option to remove selected View Layer in list.
-- Added Expand/Collapse properties to Collections list.
-
----------------
-
-### V1.0.2
-
-- Added Camera Culling option (Initial state).
-- Added Culling Start and End Area Width options.
-- Added Culling Area Location options.
-- Added Culling Area Scale options.
-- Added Culling Mask Z Location (in case of glitches just set this to a higher value).
+- Fixed bug where after selecting an EXR image to create Compositing Nodes, when undo all the steps, there are 2 nodes that had not been removed, and causes an error if you try again selecting an EXR image.
+- Fixed bug where Blender resolution does not change after creating Compositing Nodes when loading an EXR image.
+- Added "Create Bleach Bypass node" to Composition Effects. You can control Amount, Color Correction, Contrast, Highlights, Fine Highlights, Black Level and White Level.
+- Added "Create Soft Knee node" to Composition Effects. You can control Soften.
+- Added "Create Blur node" to Composition Effects. You can control Amount, Blur Amount and Blur Size.
+- Added "Create Highlights Halo node" to Composition Effects. You can control Amount, Highlights Mask, halo Intensity, Halo Blur and Halo Color.
+- Added "Create White Balance node" to Composition Effects. You can control Amount and White Level.
+- Added "Create Color Balance node" to Composition Effects. You can control Amount, Lift, Gamma and Gain.
+- Added "Enable all effects" and "Disable all effects" buttons, just to speed up a little the workflow.
+- Added a new panel in Compositing Editor. Select any TLR node and all options from each node inside of it (those that can not be showed in the TLR node) will be available in the panel. For example: any Boolean property from a node.
+- Added Documentation panel. Links to Documentation and Video tutorials. There is a switch in the panel to hide it (You can enable it again from Blender Preferences - Add-ons)
 
 ---------------
 
-### V1.0.3
+### V1.5.4
 
-- Fixed Camera Culling first state. Camera Culling is now disabled by default. 
-
----------------
-
-### V1.0.4
-
-- Fixed minor bugs.
-- Added Change View Layers order option. While changing them, every other settings will be hided. 
-- Added icon to Collections List.
-- Added automation to Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root. 
-
----------------
-
-### V1.0.5
-
-- Fixed Culling Mask object repeated for each selected object. 
-- Fixed new collection sometimes excluded when creating "New View Layer from Collection".
+- Fixed "Create Composition nodes" Film Grain and Vignette effects buttons bug.
+- Fixed Tonemap, Lens Distortion and Film Grain bug where if the other effects are disabled, this nodes doesn't have a new frame as parent.
 
 ---------------
 
@@ -198,27 +188,49 @@ Create Composition nodes. After select an EXR image, if you don't see any layer 
 
 ---------------
 
-### V1.5.4
+### V1.0.5
 
-- Fixed "Create Composition nodes" Film Grain and Vignette effects buttons bug.
-- Fixed Tonemap, Lens Distortion and Film Grain bug where if the other effects are disabled, this nodes doesn't have a new frame as parent.
+- Fixed Culling Mask object repeated for each selected object. 
+- Fixed new collection sometimes excluded when creating "New View Layer from Collection".
 
 ---------------
 
-### V1.5.5
+### V1.0.4
 
-- Fixed bug where after selecting an EXR image to create Compositing Nodes, when undo all the steps, there are 2 nodes that had not been removed, and causes an error if you try again selecting an EXR image.
-- Fixed bug where Blender resolution does not change after creating Compositing Nodes when loading an EXR image.
-- Added "Create Bleach Bypass node" to Composition Effects. You can control Amount, Color Correction, Contrast, Highlights, Fine Highlights, Black Level and White Level.
-- Added "Create Soft Knee node" to Composition Effects. You can control Soften.
-- Added "Create Blur node" to Composition Effects. You can control Amount, Blur Amount and Blur Size.
-- Added "Create Highlights Halo node" to Composition Effects. You can control Amount, Highlights Mask, halo Intensity, Halo Blur and Halo Color.
-- Added "Create White Balance node" to Composition Effects. You can control Amount and White Level.
-- Added "Create Color Balance node" to Composition Effects. You can control Amount, Lift, Gamma and Gain.
-- Added "Enable all effects" and "Disable all effects" buttons, just to speed up a little the workflow.
-- Added a new panel in Compositing Editor. Select any TLR node and all options from each node inside of it (those that can not be showed in the TLR node) will be available in the panel. For example: any Boolean property from a node.
-- Added Documentation panel. Links to Documentation and Video tutorials. There is a switch in the panel to hide it (You can enable it again from Blender Preferences - Add-ons)
+- Fixed minor bugs.
+- Added Change View Layers order option. While changing them, every other settings will be hided. 
+- Added icon to Collections List.
+- Added automation to Smart Geometry Nodes option. Now it will be disabled if it detects any object without Instances On Points node in the root. 
 
+---------------
 
+### V1.0.3
 
+- Fixed Camera Culling first state. Camera Culling is now disabled by default. 
+
+---------------
+
+### V1.0.2
+
+- Added Camera Culling option (Initial state).
+- Added Culling Start and End Area Width options.
+- Added Culling Area Location options.
+- Added Culling Area Scale options.
+- Added Culling Mask Z Location (in case of glitches just set this to a higher value).
+
+---------------
+
+### V1.0.1
+
+- Fixed: Blender crashes randomly when opening Blend files that have TLR enabled.
+- Minor fixes.
+- Added "recursive collections" to View Layer from Collection option. Now all collections inside selected one will be created too.
+- Added option to remove selected View Layer in list.
+- Added Expand/Collapse properties to Collections list.
+
+---------------
+
+### V1.0.0
+
+- Initial release.
 
