@@ -1,13 +1,13 @@
 # Three Layer Render
 
-### v1.6.3:
+### v1.6.3
 
 - Added: Blender 5.1 compatibility.
 - Fixed: Blender 5.0 error when enabling View Layers option on some situations.
 
 ---------------
 
-### v1.6.2:
+### v1.6.2
 
 - Added: Blender 5+ compatibility.
 - Fixed: Blender 4.5 bugs with Create Composition Nodes
